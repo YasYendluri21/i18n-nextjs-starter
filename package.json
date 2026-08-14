@@ -1,0 +1,25 @@
+{
+  "name": "i18n-nextjs-starter",
+  "version": "1.0.0",
+  "description": "A production-minded internationalization (i18n) starter for React/Next.js — device-locale detection, persisted preference, and an automated locale key-parity check.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check:i18n": "node scripts/check-locale-parity.mjs"
+  },
+  "dependencies": {
+    "i18next": "^23.11.5",
+    "next": "^14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^14.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.5"
+  }
+}

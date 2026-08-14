@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "i18n Starter",
+    "subtitle": "Device-locale detection, persisted preference, and a key-parity guardrail."
+  },
+  "demo": {
+    "greeting": "Hello 👋",
+    "currentLanguage": "Current language",
+    "itemCount_one": "You have {{count}} item",
+    "itemCount_other": "You have {{count}} items",
+    "cta": "Add item"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "es": "Spanish"
+  }
+}

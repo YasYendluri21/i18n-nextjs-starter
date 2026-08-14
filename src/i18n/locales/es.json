@@ -1,0 +1,18 @@
+{
+  "app": {
+    "title": "Plantilla i18n",
+    "subtitle": "Detección del idioma del dispositivo, preferencia persistente y una verificación de paridad de claves."
+  },
+  "demo": {
+    "greeting": "Hola 👋",
+    "currentLanguage": "Idioma actual",
+    "itemCount_one": "Tienes {{count}} artículo",
+    "itemCount_other": "Tienes {{count}} artículos",
+    "cta": "Agregar artículo"
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "Inglés",
+    "es": "Español"
+  }
+}
